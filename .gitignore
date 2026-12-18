@@ -1,0 +1,7 @@
+hasil/
+__pycache__/
+*.pyc
+.env
+*_key.txt
+*_token.txt
+*_account.txt
